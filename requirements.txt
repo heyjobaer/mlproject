@@ -40,3 +40,6 @@ tavily-python
 chromadb
 python-docx
 docx2txt
+langchain-openai
+langchain-core
+langchain_classic
