@@ -43,4 +43,3 @@ docx2txt
 langchain-openai
 langchain-core
 langchain_classic
-shutil
